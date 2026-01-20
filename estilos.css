@@ -1,0 +1,45 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #fff7f0;
+margin: 0;
+}
+
+/*continua*/
+nav {
+margin: 10px;
+color: #000;
+text-decoration: none;
+font-weight: bold;
+}
+
+header {
+background-color: hwb(191 56% 0%);
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+/*continua*/
+button {
+padding: 10px 20px;
+background-color: hwb(191 56% 0%);
+color: white;
+border: none;
+cursor: pointer;
+}
+
+section {
+padding: 20px;
+}
+
+nav {
+background-color: #b3e3ff;
+padding: 10px;
+text-align: center;
+}
+
+footer {
+background-color: #b3e3ff;
+text-align: center;
+padding: 10px;
+}
